@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1600" height="700" viewBox="0 0 1600 700" role="img" aria-labelledby="title desc">
-<title id="title">Anish Mahato | Full Stack Engineer | Python, agentic AI, cloud and integrations</title>
-<desc id="desc">Left: a conceptual system workflow connects product interfaces to APIs, Python and AI services, HubSpot, Chargebee, Auth0, Docker images, AWS, and data services. Right: Anish Mahato, a Full Stack Engineer in Dubai working on Core, agentic AI workflows and an ecosystem of over 1,000 smart-device integrations.</desc>
+<title id="title">Anish Mahato | Full-Stack Engineer | Backend Systems</title>
+<desc id="desc">Anish Mahato, a Full-Stack Engineer focused on Backend Systems in Dubai, with 5 years of enterprise product delivery. A conceptual workflow connects product interfaces, APIs, Python services, CRM and billing integrations, secure identity, containers, cloud operations, and data services.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101e32"/><stop offset="1" stop-color="#080e19"/></linearGradient>
   <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#9bb9d7" stroke-opacity=".045"/></pattern>
@@ -61,19 +61,19 @@
   <rect x="982" y="40" width="578" height="620" rx="20" fill="#111f32" stroke="#2a3d54"/>
   <text x="1020" y="92" font-size="16" letter-spacing="3" font-weight="600" fill="#8af1d0">ABOUT ME</text>
   <text x="1017" y="165" font-size="57" font-weight="700" fill="#f2f6fc" letter-spacing="-2">Anish Mahato</text>
-  <text x="1020" y="208" font-size="28" font-weight="600" fill="#c2d0e3">Full Stack Engineer</text>
+  <text x="1020" y="208" font-size="25" font-weight="600" fill="#c2d0e3">Full-Stack Engineer | Backend Systems</text>
   <circle cx="1026" cy="245" r="4" fill="#8af1d0"/>
   <text x="1042" y="252" font-size="19" fill="#8da5c2">Dubai, UAE</text>
   <path d="M1020 279H1520" stroke="#2a3d54"/>
-  <text x="1017" y="348" font-size="65" font-weight="700" fill="#8af1d0" letter-spacing="-2">1,000+</text>
-  <text x="1020" y="384" font-size="25" fill="#d4dfec">smart-device integrations</text>
-  <text x="1020" y="417" font-size="21" fill="#97adc7">Core OS · AI home &amp; hospitality</text>
+  <text x="1017" y="348" font-size="65" font-weight="700" fill="#8af1d0" letter-spacing="-2">5 years</text>
+  <text x="1020" y="384" font-size="25" fill="#d4dfec">enterprise product delivery</text>
+  <text x="1020" y="417" font-size="21" fill="#97adc7">System design · Backend · AI products</text>
   <path d="M1020 449H1520" stroke="#2a3d54"/>
   <g font-size="24" fill="#cad6e5">
-    <text x="1020" y="493">Python services. Agentic AI.</text>
-    <text x="1020" y="528">Connected systems. Cloud delivery.</text>
+    <text x="1020" y="493">Product design to release.</text>
+    <text x="1020" y="528">Secure systems. Cloud delivery.</text>
   </g>
-  <text x="1020" y="585" font-size="20" fill="#8af1d0" font-weight="600">OBSERVE → UNDERSTAND → ACT → REFINE</text>
+  <text x="1020" y="585" font-size="20" fill="#8af1d0" font-weight="600">DESIGN → BUILD → INTEGRATE → OPERATE</text>
   <text x="1020" y="623" font-size="21" fill="#97adc7">Python · TypeScript · Docker · AWS</text>
 </g>
 </svg>

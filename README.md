@@ -1,4 +1,4 @@
-![Anish Mahato | Full Stack Engineer | Agentic AI, connected systems, and enterprise platforms](./assets/banner.svg)
+![Anish Mahato | Full-Stack Engineer | Backend Systems](./assets/banner.svg)
 
 <p align="center">
   <a href="https://anishnp.vercel.app"><strong>Portfolio ↗</strong></a>
@@ -8,85 +8,74 @@
   <a href="mailto:anishgithub890@gmail.com">Email</a>
 </p>
 
-## Hi, I'm Anish — Full Stack Engineer.
+## Anish Mahato · Full-Stack Engineer | Backend Systems
 
-Based in **Dubai, UAE**, I build connected systems and enterprise applications—from product interfaces and backend services to data architecture and cloud deployment.
+**Dubai, UAE · 5 years of experience**
 
-At **CASABOT – AI HOME**, I contribute to **Core, our proprietary operating system for AI-powered homes and hospitality**, working on Python services, agentic AI workflows, and platform engineering within an ecosystem of **1,000+ smart-device integrations**. My earlier work spans multi-tenant SaaS, HRMS/CRM, property platforms, and financial operations.
+I deliver enterprise and AI products, owning work from system design and product concepts through development, deployment, and client support.
 
 ### Current work
 
-**CASABOT – AI HOME · Full Stack Engineer**<br>
-Dubai, UAE · February 2026 – Present
+**CASABOT - AI HOME · Full Stack Engineer**<br>
+Dubai, UAE · February 2026 - Present
 
-- **Core OS & cross-brand integrations:** Contribute at the operating-system platform level to an ecosystem of 1,000+ smart-device integrations across different brands. Connect device capabilities, AI services, and automation workflows for homes and hospitality, while addressing interoperability and integration scaling issues.
-- **Python & agentic AI:** Work on agents that observe system state, understand context and intent, and act through services and device integrations, with a focus on evaluating outcomes and refining behavior.
-- **Apiary · Hospitality & conversational AI:** Work on hospitality property management system (PMS) integrations, including Opera, and implement room-level conversational AI agents that connect guest interactions with hospitality workflows.
-- **Business platform integrations:** Connect HubSpot, Chargebee, and Auth0 with CRM, subscription billing, and identity workflows.
-- **System design & scaling:** Work on service boundaries, user-traffic handling, and scalable backend workflows. Use RabbitMQ for asynchronous messaging, background workers for long-running jobs, and multithreading where appropriate to support concurrent workloads.
-- **Product delivery & operations:** Build React/Next.js interfaces and backend integrations, create Docker images, and deploy and troubleshoot services on AWS EC2 with Linux and Amazon DocumentDB.
+- Collaborate with product designers to deliver polished, enterprise-grade customer and integrator portals, owning frontend delivery from design concepts through development and release; recognized by the CEO.
+- Resolve partner and client support tickets, turning technical findings and feedback into product improvements.
+- Build event-driven automation and LLM tool execution with RabbitMQ workers, bounded retries, and reconciliation.
+- Contribute to autonomous AI Home automation with learned device patterns, sensor context, and user approval.
+- Develop knowledge grounding and AI guardrails, with 105 evaluation scenarios covering tool use, prompt injection, and room isolation.
+- Connect hospitality, CRM, and billing workflows through Oracle OPERA/OHIP, smart-device platforms, HubSpot, and Chargebee.
+- Implement Auth0/OIDC authentication, server-side authorization, and Cloudflare-protected gateway access.
+- Deploy Docker services on AWS EC2/Linux, add OpenTelemetry/Grafana monitoring, and support CI/CD releases.
 
-**Agentic workflow:** Observe → Understand → Plan → Act → Evaluate → Refine.<br>
-My focus is connecting each step to application context and actionable services, then using outcomes to guide more relevant, reliable agent behavior.
+**Voice and chat delivery:** Built microphone-enabled chat with streamed text/audio and room- and stay-specific history. Reduced peak guest acknowledgement time from 3.7s to ~0.6s in a 2,000-request simulation.
 
-### Featured engineering projects
-
-#### [People & Customer Operations](https://github.com/anishgithub890/hrms-module)
-**Multi-tenant HRMS & CRM platform**
-
-Employee lifecycle, recruitment, payroll, lead scoring, sales pipelines, and forecasting in a platform with separate company and super-admin applications. Engineering work spans company data isolation, granular permissions, real-time notifications, audit logs, and backend/frontend architecture.
-
-**Stack:** Next.js · TypeScript · Express · MySQL · Prisma · Redis · Socket.io · Docker
-
-#### [Property Operations Suite](https://github.com/anishgithub890/realestate)
-**Property, tenancy & contract management**
-
-Property, tenant, landlord, contract, payment, and maintenance workflows in a multi-tenant system. The architecture combines a Next.js interface with Express APIs, role-based access, approval flows, broker records, and operational reporting.
-
-**Stack:** Next.js · TypeScript · Node.js · Express · MySQL · Prisma · Redis
-
-#### [POS](https://github.com/anishgithub890/billing-pos-nextjs)
-**Retail billing, returns & sales operations**
-
-Sales invoices, returns, receipts, customer credit, inventory integration, and reporting. The interface supports multiple payment methods, tax and currency handling, validated forms, permission-aware actions, and printable documents.
-
-**Stack:** Next.js · TypeScript · Tailwind CSS · React Hook Form · Zod · Recharts
+**Customer platform:** Built onboarding, subscriptions, gateway linking, ticketing, and knowledge-base chatbot support; migrated to DocumentDB while preserving ~380 database call sites.
 
 ### Earlier experience
 
 **Chaturvedi Software House LLC · Full Stack Engineer**<br>
-Dubai, UAE · 2024 – January 2026
+Dubai, UAE · 2024 - January 2026
 
-- Developed HRMS/CRM workflows and multi-tenant architecture, covering authentication, permissions, database design, reusable interfaces, and real-time updates.
-- Built property marketplace and management features: AI-assisted matching, contracts, payments, maintenance, and reporting.
-- Developed APIs and integrations for ERP, inventory, and financial operations.
+- Led TallyPrime ERP engineering and team coordination across up to seven client departments, diagnosing business issues and delivering end-to-end solutions directly to stakeholders.
+- Integrated TallyPrime with eCommerce and CRM for finance and inventory automation; optimized APIs with Redis/Socket.io and collaborated with the mobile team on app development.
+- Designed multi-tenant HRMS/CRM with company isolation, 100+ permissions, 200+ REST endpoints, and a 100+ table schema.
+- Owned real estate CRM frontend, backend gateways, hosting, and on-premises client deployments, including AI matching, bulk imports, and Bayut/PropertyFinder integrations.
+- Delivered Fincore RMS contracts, payments, KYC, and maintenance workflows with 105+ reusable components and 15+ master-data modules.
 
 <details>
-<summary><strong>Earlier roles & additional project experience</strong></summary>
+<summary><strong>Earlier roles</strong></summary>
 
-**Channakya Software Private Limited · Full Stack Engineer**<br>
-Kathmandu, Nepal · February – November 2022
+**Channakya Software Private Limited · Software Engineer**<br>
+Kathmandu, Nepal · October 2022 - November 2023
 
-Node.js APIs, React/TypeScript interfaces, MongoDB and MySQL integrations, .NET e-commerce contributions, and API testing.
+- Built APIs and interfaces for banking, tourism, and recruitment applications using Node.js, React, MySQL, and MongoDB.
+- Contributed to .NET eCommerce development and API integration testing.
 
-**Islington College Kathmandu · Full Stack Engineer Intern**<br>
-Kathmandu, Nepal · November 2020 – October 2021
+**Islington College · Full Stack Developer Intern**<br>
+Kathmandu, Nepal · November 2020 - October 2021
 
-Mobile and backend contributions using Flutter, Laravel, MySQL, Android Java, and Oracle.
-
-**Additional work domains:** Broker and listing networks, customer relationship workflows, financial and inventory systems, mobile applications, and commerce platforms.
+Flutter, Laravel/MySQL, Android Java, and Oracle Database development.
 
 </details>
 
-### Technology toolkit
+### Public engineering projects
 
-**Product:** React · Next.js · TypeScript · Tailwind CSS · shadcn/ui<br>
-**Services & AI:** Python · Node.js · Express · REST APIs · Socket.io · Agentic workflows<br>
-**Data:** MySQL · MongoDB · DocumentDB · Prisma · Redis<br>
-**Infrastructure:** RabbitMQ · Background workers · Multithreading · Docker · AWS EC2 · Linux · Git<br>
-**Integrations:** Smart devices · Hospitality PMS / Opera · HubSpot · Chargebee · Auth0
+- [HRMS & CRM](https://github.com/anishgithub890/hrms-module): Multi-tenant employee and sales operations with company isolation, permissions, and real-time workflows.
+- [Property Operations](https://github.com/anishgithub890/realestate): Property, tenancy, contracts, payments, and maintenance management.
+- [Fincore POS](https://github.com/anishgithub890/billing-pos-nextjs): Retail invoicing, returns, receipts, customer credit, and inventory integration.
+
+### Technical skills
+
+**Languages:** TypeScript, JavaScript, Python, SQL<br>
+**Frontend:** React, Next.js, Lit, Tailwind CSS<br>
+**Backend & data:** Node.js, Express, aiohttp, asyncio, MySQL, MongoDB, DocumentDB, Redis<br>
+**Messaging & integration:** RabbitMQ, background workers, WebSockets, MCP, WhatsApp chat/call integration<br>
+**Architecture & security:** System design, event-driven systems, multi-tenant SaaS, Auth0/OIDC, RBAC<br>
+**AI engineering:** Voice/chat agents, STT/TTS, knowledge grounding, guardrails, LLM evals, OpenAI/ElevenLabs APIs<br>
+**Cloud & delivery:** AWS EC2, Docker, Linux, OpenTelemetry, Grafana, CI/CD (intermediate)
 
 ---
 
-Open to technical conversations and collaboration on **agentic AI, connected systems, and enterprise platforms**.<br>
+Open to collaboration on **backend systems, enterprise platforms, and connected products**.<br>
 [Let's connect](https://www.linkedin.com/in/anishpabe/) · [Send me an email](mailto:anishgithub890@gmail.com)
