@@ -8,18 +8,21 @@
   <a href="mailto:anishgithub890@gmail.com">Email</a>
 </p>
 
-## Anish Mahato · Full-Stack Engineer | Backend Systems
+## Anish Mahato · Senior Full Stack Engineer
 
-**Dubai, UAE · 5 years of experience**
+**AI Platforms and Event-Driven Systems**
 
-I deliver enterprise and AI products, owning work from system design and product concepts through development, deployment, and client support.
+**Dubai, UAE · 5+ years of experience**
+
+I ship SaaS and AI products in TypeScript, React, Next.js, Node.js, and Python. My work spans database design, product interfaces, event-driven services, and production monitoring, working directly with product teams, clients, and mobile developers.
 
 ### Current work
 
 **CASABOT - AI HOME · Full Stack Engineer**<br>
 Dubai, UAE · February 2026 - Present
 
-- Collaborate with product designers to deliver polished, enterprise-grade customer and integrator portals, owning frontend delivery from design concepts through development and release; recognized by the CEO.
+- Lead frontend and backend development of the Customer, Admin, and Integrator portals, from product design through production release; commended by the CEO.
+- Build role-based administration, fleet management, gateway diagnostics, and device commissioning workflows.
 - Resolve partner and client support tickets, turning technical findings and feedback into product improvements.
 - Build event-driven automation and LLM tool execution with RabbitMQ workers, bounded retries, and reconciliation.
 - Contribute to autonomous AI Home automation with learned device patterns, sensor context, and user approval.
@@ -35,7 +38,7 @@ Dubai, UAE · February 2026 - Present
 ### Earlier experience
 
 **Chaturvedi Software House LLC · Full Stack Engineer**<br>
-Dubai, UAE · 2024 - January 2026
+Dubai, UAE · March 2024 - January 2026
 
 - Led TallyPrime ERP engineering and team coordination across up to seven client departments, diagnosing business issues and delivering end-to-end solutions directly to stakeholders.
 - Integrated TallyPrime with eCommerce and CRM for finance and inventory automation; optimized APIs with Redis/Socket.io and collaborated with the mobile team on app development.
@@ -47,15 +50,12 @@ Dubai, UAE · 2024 - January 2026
 <summary><strong>Earlier roles</strong></summary>
 
 **Channakya Software Private Limited · Software Engineer**<br>
-Kathmandu, Nepal · October 2022 - November 2023
+Kathmandu, Nepal · October 2021 - November 2023
 
 - Built APIs and interfaces for banking, tourism, and recruitment applications using Node.js, React, MySQL, and MongoDB.
 - Contributed to .NET eCommerce development and API integration testing.
 
-**Islington College · Full Stack Developer Intern**<br>
-Kathmandu, Nepal · November 2020 - October 2021
-
-Flutter, Laravel/MySQL, Android Java, and Oracle Database development.
+- Built applications with Flutter, Laravel/MySQL, Android Java, and Oracle Database.
 
 </details>
 
@@ -69,11 +69,12 @@ Flutter, Laravel/MySQL, Android Java, and Oracle Database development.
 
 **Languages:** TypeScript, JavaScript, Python, SQL<br>
 **Frontend:** React, Next.js, Lit, Tailwind CSS<br>
-**Backend & data:** Node.js, Express, aiohttp, asyncio, MySQL, MongoDB, DocumentDB, Redis<br>
-**Messaging & integration:** RabbitMQ, background workers, WebSockets, MCP, WhatsApp chat/call integration<br>
-**Architecture & security:** System design, event-driven systems, multi-tenant SaaS, Auth0/OIDC, RBAC<br>
+**Backend & data:** Node.js, Express, REST APIs, Python (FastAPI, aiohttp, asyncio), MySQL, MongoDB, Amazon DocumentDB, Redis, Prisma<br>
+**Messaging & integration:** RabbitMQ, background workers, WebSockets, Socket.IO, MCP, WhatsApp chat/call integration<br>
+**Architecture & security:** System design, event-driven systems, multi-tenant SaaS, Auth0/OIDC, RBAC, Cloudflare<br>
 **AI engineering:** Voice/chat agents, STT/TTS, knowledge grounding, guardrails, LLM evals, OpenAI/ElevenLabs APIs<br>
-**Cloud & delivery:** AWS EC2, Docker, Linux, OpenTelemetry, Grafana, CI/CD (intermediate)
+**Cloud & delivery:** AWS EC2, Docker, Linux, OpenTelemetry, Grafana, CI/CD<br>
+**Business integrations:** Oracle OPERA/OHIP, HubSpot, Chargebee, TallyPrime, Bayut, PropertyFinder
 
 ---
 
