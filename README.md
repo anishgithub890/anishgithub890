@@ -1,4 +1,4 @@
-<p align="center"><img src="./assets/portrait-ascii.png" alt="Text-art portrait of Anish Mahato" width="300"></p>
+<div align="center"><table><tr><td valign="top"><img src="./assets/avi-ascii.svg" width="370" alt="ASCII portrait of Anish Mahato" /></td><td valign="top"><img src="./assets/info-card.svg" width="490" alt="Experience and stack" /></td></tr></table></div>
 
 <p align="center">
   <a href="https://anishnp.vercel.app"><strong>Portfolio ↗</strong></a>
