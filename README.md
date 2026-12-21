@@ -18,6 +18,6 @@ I build SaaS and AI products across interfaces, databases, and event-driven serv
 
 **Currently:** Full Stack Engineer at CASABOT Technology Ltd, building AI-powered smart homes and hospitality.
 
-**Stack:** TypeScript, React, Next.js, Node.js, Python, SQL, MongoDB, RabbitMQ, and AWS.
+**Stack:** TypeScript, React, Next.js, Node.js, Python, SQL, MySQL, PostgreSQL, MongoDB, RabbitMQ, and AWS.
 
 **Earlier experience:** Java (Android), C# (.NET), Dart (Flutter), PHP (Laravel).
