@@ -16,7 +16,7 @@ Dubai, UAE · 5+ years of experience
 
 I build SaaS and AI products across interfaces, databases, and event-driven services.
 
-**Currently:** Full Stack Engineer at CASABOT – AI HOME, building fleet portals and automation.
+**Currently:** Full Stack Engineer at CASABOT Technology Ltd, building AI-powered smart homes and hospitality.
 
 **Stack:** TypeScript, React, Next.js, Node.js, Python, SQL, MongoDB, RabbitMQ, and AWS.
 
